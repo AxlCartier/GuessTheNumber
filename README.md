@@ -1,4 +1,4 @@
-# A Guessing Game
+# Guess The Number!
 
 Take part and try to guess a number between 1 and 100(!)
 
