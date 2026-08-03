@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number</title>
+</head>
+<body>    
+
+    <h1>Hi! Wanna' Guess A Number Between 1 and 100?</h1>
+    <input type="text" aria-label="Input to guess a number between 1 and 10" id="Input" placeholder="Take A Guess!" />
+    <button onclick="theGuessing()" id="myButton" >And....</button>
+    <p id="teller"></p>
+
+
+    <script>
+        const TheCorrectNumber = Math.floor(Math.random() * 100 ) + 1;
+        console.log(TheCorrectNumber)
+
+
+       const Guess = document.getElementById('Input');
+       const TheTeller = document.getElementById('teller')
+
+       function theGuessing(){
+       const PlayersGuess = Number(Guess.value);
+
+    
+    if (PlayersGuess === TheCorrectNumber){
+        TheTeller.textContent = "You Guessed The Right Number!"
+        TheTeller.style.backgroundColor = "green";
+        TheTeller.style.color = "white";
+
+    }
+    
+    if(PlayersGuess < TheCorrectNumber) {
+        TheTeller.textContent = "Your guess is higher than the correct answer!" 
+    }
+    
+
+    if(PlayersGuess > TheCorrectNumber) {
+        TheTeller.textContent = "Your guess is higher than the correct answer!" 
+    }
+    
+
+
+ 
+
+}
+    </script>
+</body>
+</html>
