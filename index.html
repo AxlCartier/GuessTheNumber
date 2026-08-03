@@ -9,7 +9,7 @@
 
     <h1>Hi! Wanna' Guess A Number Between 1 and 100?</h1>
     <input type="text" aria-label="Input to guess a number between 1 and 10" id="Input" placeholder="Take A Guess!" />
-    <button onclick="theGuessing()" id="myButton" >And....</button>
+    <button onclick="theGuessing()" onclick="counter()">And....</button>
     <p id="teller"></p>
 
 
@@ -20,6 +20,7 @@
 
        const Guess = document.getElementById('Input');
        const TheTeller = document.getElementById('teller')
+
 
        function theGuessing(){
        const PlayersGuess = Number(Guess.value);
@@ -34,11 +35,18 @@
     
     if(PlayersGuess < TheCorrectNumber) {
         TheTeller.textContent = "Your guess is higher than the correct answer!" 
+        TheTeller.style.backgroundColor = "red";
+        TheTeller.style.color = "black";
+
+
     }
     
 
     if(PlayersGuess > TheCorrectNumber) {
         TheTeller.textContent = "Your guess is higher than the correct answer!" 
+        TheTeller.style.backgroundColor = "red";
+        TheTeller.style.color = "black";
+
     }
     
 
