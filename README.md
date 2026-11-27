@@ -19,7 +19,7 @@ I wanted the game to originally be guessing a number between 1 and 10, but reali
 
 * Clone this repo, by pressing on the big green button that says "<> Code", and following the instructions
 
-* On your command line, in an IDE of your choice, type in this:
+* On your command line, and in an IDE of your choice, type in this:
 
 ```
 git clone <whatever-you-copied>
