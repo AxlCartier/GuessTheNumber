@@ -17,9 +17,6 @@ I wanted the game to originally be guessing a number between 1 and 10, but reali
 
 ### Executing program
 
-* Fork this repo 
-(If you don't know how to, I'd suggest to take a look in [the official Github Docs](https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo)
-
 * Clone this repo, by pressing on the big green button that says "<> Code", and following the instructions
 
 * On your command line, in an IDE of your choice, type in this:
